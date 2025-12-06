@@ -26,9 +26,8 @@ Just run it.
 
 *don't forget to download the drivers zip file*
 - Open **PowerShell** (or Windows Terminal with PowerShell) as administrator.
-- <hr>
-
 - A good minute and we're done, drivers installed!
+- <hr>
 
 ## Why is this a thing? Where does it download drivers from?
 
